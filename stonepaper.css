@@ -1,0 +1,150 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: "Poppins", sans-serif;
+}
+
+body {
+	min-height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background: linear-gradient(135deg, #141e30, #243b55);
+	color: white;
+	padding: 20px;
+}
+
+.hero {
+	width: 100%;
+	max-width: 750px;
+	background: rgba(255, 255, 255, 0.08);
+	backdrop-filter: blur(12px);
+	border-radius: 25px;
+	padding: 40px 30px;
+	text-align: center;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+	border: 1px solid rgba(255, 255, 255, 0.15);
+	position: relative;
+	overflow: hidden;
+}
+
+.hero::before {
+	content: "";
+	position: absolute;
+	width: 250px;
+	height: 250px;
+	background: rgba(255, 255, 255, 0.08);
+	border-radius: 50%;
+	top: -80px;
+	left: -80px;
+}
+
+.hero::after {
+	content: "";
+	position: absolute;
+	width: 200px;
+	height: 200px;
+	background: rgba(255, 255, 255, 0.05);
+	border-radius: 50%;
+	bottom: -70px;
+	right: -70px;
+}
+
+.title {
+	font-size: 3rem;
+	font-weight: bold;
+	margin-bottom: 10px;
+	letter-spacing: 2px;
+	color: #ffd369;
+	text-shadow: 0 0 10px rgba(255, 211, 105, 0.6);
+}
+
+.subtitle {
+	font-size: 1.1rem;
+	color: #dddddd;
+	margin-bottom: 35px;
+}
+
+.choices {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 30px;
+	flex-wrap: wrap;
+	margin-bottom: 40px;
+}
+
+.icon {
+	width: 120px;
+	height: 120px;
+	object-fit: cover;
+	border-radius: 50%;
+	background: white;
+	padding: 10px;
+	border: 4px solid transparent;
+	cursor: pointer;
+	transition: all 0.3s ease;
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.icon:hover {
+	transform: translateY(-10px) scale(1.08);
+	border-color: #ffd369;
+	box-shadow: 0 0 25px rgba(255, 211, 105, 0.8);
+}
+
+div {
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	gap: 20px;
+	flex-wrap: wrap;
+	margin-top: 20px;
+}
+
+div h1 {
+	background: rgba(255, 255, 255, 0.1);
+	padding: 20px 30px;
+	border-radius: 20px;
+	font-size: 1.4rem;
+	min-width: 250px;
+	box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+	border: 1px solid rgba(255, 255, 255, 0.15);
+	transition: transform 0.3s ease;
+}
+
+div h1:hover {
+	transform: scale(1.05);
+}
+
+#score,
+#computer-score {
+	display: inline-block;
+	margin-left: 10px;
+	font-size: 2rem;
+	font-weight: bold;
+	color: #ffd369;
+	text-shadow: 0 0 10px rgba(255, 211, 105, 0.7);
+}
+
+@media (max-width: 700px) {
+	.title {
+		font-size: 2.2rem;
+	}
+
+	.icon {
+		width: 90px;
+		height: 90px;
+	}
+
+	div h1 {
+		font-size: 1.1rem;
+		min-width: 100%;
+	}
+
+	#score,
+	#computer-score {
+		font-size: 1.6rem;
+	}
+}

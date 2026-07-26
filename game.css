@@ -1,0 +1,121 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: "Poppins", sans-serif;
+}
+
+body {
+	min-height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background: linear-gradient(135deg, #0f172a, #1e293b, #111827);
+	color: white;
+	padding: 20px;
+}
+
+h1 {
+	text-align: center;
+	font-size: 3rem;
+	margin-bottom: 35px;
+	color: #38bdf8;
+	letter-spacing: 3px;
+	text-transform: uppercase;
+	text-shadow: 0 0 15px rgba(56, 189, 248, 0.8);
+}
+
+ul {
+	list-style: none;
+	width: 100%;
+	max-width: 500px;
+	background: rgba(255, 255, 255, 0.08);
+	padding: 35px;
+	border-radius: 25px;
+	backdrop-filter: blur(12px);
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+	border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+li {
+	margin: 20px 0;
+}
+
+li a {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	text-decoration: none;
+	color: white;
+	font-size: 1.3rem;
+	font-weight: 600;
+	padding: 18px 22px;
+	border-radius: 18px;
+	background: rgba(255, 255, 255, 0.08);
+	transition: all 0.3s ease;
+	position: relative;
+	overflow: hidden;
+}
+
+li a::before {
+	content: "🎮";
+	font-size: 1.5rem;
+	margin-right: 12px;
+}
+
+li a::after {
+	content: "▶";
+	font-size: 1.2rem;
+	color: #38bdf8;
+	transition: transform 0.3s ease;
+}
+
+li a:hover {
+	transform: translateY(-5px) scale(1.03);
+	background: linear-gradient(135deg, #2563eb, #38bdf8);
+	box-shadow: 0 0 20px rgba(56, 189, 248, 0.7);
+}
+
+li a:hover::after {
+	transform: translateX(6px);
+	color: white;
+}
+
+body::before {
+	content: "";
+	position: absolute;
+	width: 300px;
+	height: 300px;
+	background: rgba(56, 189, 248, 0.15);
+	border-radius: 50%;
+	top: -100px;
+	left: -100px;
+	filter: blur(40px);
+}
+
+body::after {
+	content: "";
+	position: absolute;
+	width: 250px;
+	height: 250px;
+	background: rgba(37, 99, 235, 0.15);
+	border-radius: 50%;
+	bottom: -100px;
+	right: -100px;
+	filter: blur(40px);
+}
+
+@media (max-width: 600px) {
+	h1 {
+		font-size: 2rem;
+	}
+
+	ul {
+		padding: 25px;
+	}
+
+	li a {
+		font-size: 1rem;
+		padding: 15px 18px;
+	}
+}

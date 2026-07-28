@@ -1,0 +1,19 @@
+{
+  "name": "game-hub",
+  "version": "1.0.0",
+  "description": "A collection of classic games including Stone Paper Scissor, Tic Tac Toe, and Memory Game",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'No build step required for static site'"
+  },
+  "keywords": [
+    "games",
+    "static-site",
+    "vanilla-js"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@vercel/analytics": "^1.4.1"
+  }
+}

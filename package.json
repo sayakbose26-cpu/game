@@ -1,0 +1,23 @@
+{
+  "name": "game-o1ep",
+  "version": "1.0.0",
+  "description": "Gaming Hub - A collection of classic games including Stone Paper Scissor, Tic Tac Toe, and Memory Game",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sayakbose26-cpu/game.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sayakbose26-cpu/game/issues"
+  },
+  "homepage": "https://github.com/sayakbose26-cpu/game#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
